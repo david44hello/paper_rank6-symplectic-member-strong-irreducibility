@@ -1,0 +1,20 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "RegistrySolution",
+  "definition_names": [],
+  "theorem_names": [
+    "SympRank6.Paper.theorem_E_parts_1_and_2",
+    "SympRank6.Paper.theorem_E_open_subgroup_transport",
+    "SympRank6.Paper.theorem_E_part_2b_inertia",
+    "SympRank6.Paper.theorem_E_part_3_residual",
+    "SympRank6.Paper.theorem_F",
+    "SympRank6.Paper.theorem_G",
+    "SympRank6.Paper.proposition_A_1"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "enable_nanoda": true
+}

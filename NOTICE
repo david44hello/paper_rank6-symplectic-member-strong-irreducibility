@@ -1,0 +1,8 @@
+One Symplectic Member Forces Strong Irreducibility at Almost Every Prime in Rank Six
+Copyright (C) Dave Goel 2026--now.
+
+This repository is licensed under the Apache License, Version 2.0 (see LICENSE).
+
+The pruned definitions in `lean/P102_1D/` are adapted from the companion Lean 4
+formalization for Dave Goel's paper on strong irreducibility of rank-six compatible
+systems (`[GoI]`), also licensed under the Apache License, Version 2.0.
