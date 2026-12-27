@@ -6,6 +6,6 @@ authors:
   - family-names: "Goel"
     given-names: "Dave"
     orcid: "https://orcid.org/0009-0008-7568-1943"
-version: "1"
-date-released: "2026-12-17"
+version: "v2"
+date-released: 2026-12-27
 repository-code: "https://github.com/david44hello/paper_rank6-symplectic-member-strong-irreducibility"
